@@ -1,0 +1,524 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - generic [ref=e9]: AAPL
+          - generic [ref=e10]: $189.45
+          - generic [ref=e11]: +1.25%
+          - generic [ref=e12]: "|"
+        - generic [ref=e13]:
+          - generic [ref=e14]: TSLA
+          - generic [ref=e15]: $248.70
+          - generic [ref=e16]: "-2.05%"
+          - generic [ref=e17]: "|"
+        - generic [ref=e18]:
+          - generic [ref=e19]: NVDA
+          - generic [ref=e20]: $875.35
+          - generic [ref=e21]: +2.21%
+          - generic [ref=e22]: "|"
+        - generic [ref=e23]:
+          - generic [ref=e24]: MSFT
+          - generic [ref=e25]: $415.20
+          - generic [ref=e26]: +0.75%
+          - generic [ref=e27]: "|"
+        - generic [ref=e28]:
+          - generic [ref=e29]: AMZN
+          - generic [ref=e30]: $183.90
+          - generic [ref=e31]: "-0.78%"
+          - generic [ref=e32]: "|"
+        - generic [ref=e33]:
+          - generic [ref=e34]: GOOGL
+          - generic [ref=e35]: $162.55
+          - generic [ref=e36]: +1.15%
+          - generic [ref=e37]: "|"
+        - generic [ref=e38]:
+          - generic [ref=e39]: META
+          - generic [ref=e40]: $512.30
+          - generic [ref=e41]: +1.51%
+          - generic [ref=e42]: "|"
+        - generic [ref=e43]:
+          - generic [ref=e44]: NFLX
+          - generic [ref=e45]: $628.40
+          - generic [ref=e46]: "-1.92%"
+          - generic [ref=e47]: "|"
+        - generic [ref=e48]:
+          - generic [ref=e49]: AAPL
+          - generic [ref=e50]: $189.45
+          - generic [ref=e51]: +1.25%
+          - generic [ref=e52]: "|"
+        - generic [ref=e53]:
+          - generic [ref=e54]: TSLA
+          - generic [ref=e55]: $248.70
+          - generic [ref=e56]: "-2.05%"
+          - generic [ref=e57]: "|"
+        - generic [ref=e58]:
+          - generic [ref=e59]: NVDA
+          - generic [ref=e60]: $875.35
+          - generic [ref=e61]: +2.21%
+          - generic [ref=e62]: "|"
+        - generic [ref=e63]:
+          - generic [ref=e64]: MSFT
+          - generic [ref=e65]: $415.20
+          - generic [ref=e66]: +0.75%
+          - generic [ref=e67]: "|"
+        - generic [ref=e68]:
+          - generic [ref=e69]: AMZN
+          - generic [ref=e70]: $183.90
+          - generic [ref=e71]: "-0.78%"
+          - generic [ref=e72]: "|"
+        - generic [ref=e73]:
+          - generic [ref=e74]: GOOGL
+          - generic [ref=e75]: $162.55
+          - generic [ref=e76]: +1.15%
+          - generic [ref=e77]: "|"
+        - generic [ref=e78]:
+          - generic [ref=e79]: META
+          - generic [ref=e80]: $512.30
+          - generic [ref=e81]: +1.51%
+          - generic [ref=e82]: "|"
+        - generic [ref=e83]:
+          - generic [ref=e84]: NFLX
+          - generic [ref=e85]: $628.40
+          - generic [ref=e86]: "-1.92%"
+          - generic [ref=e87]: "|"
+      - generic [ref=e88]:
+        - generic [ref=e89]:
+          - generic [ref=e90]:
+            - img [ref=e92]
+            - generic [ref=e93]: QuantAI
+          - generic [ref=e94]:
+            - button "Dashboard" [ref=e95] [cursor=pointer]
+            - button "Markets" [ref=e96] [cursor=pointer]
+            - button "Portfolio" [ref=e97] [cursor=pointer]
+            - button "Screener" [ref=e98] [cursor=pointer]
+        - generic [ref=e99]:
+          - generic [ref=e100]:
+            - img [ref=e101]
+            - textbox "Search stocks..." [ref=e104]
+          - generic [ref=e105]:
+            - img [ref=e106]
+            - generic [ref=e110]: Market Open
+          - button [ref=e111] [cursor=pointer]:
+            - img [ref=e112]
+          - button "SP" [ref=e116] [cursor=pointer]
+    - main [ref=e117]:
+      - generic [ref=e118]:
+        - generic [ref=e119]:
+          - img [ref=e121]
+          - generic [ref=e123]:
+            - paragraph [ref=e124]: S&P 500
+            - paragraph [ref=e125]: 5,302.43
+            - paragraph [ref=e126]: +0.82% today
+        - generic [ref=e127]:
+          - img [ref=e129]
+          - generic [ref=e130]:
+            - paragraph [ref=e131]: NASDAQ
+            - paragraph [ref=e132]: 16,742.38
+            - paragraph [ref=e133]: +1.14% today
+        - generic [ref=e134]:
+          - img [ref=e136]
+          - generic [ref=e139]:
+            - paragraph [ref=e140]: Gainers / Losers
+            - paragraph [ref=e141]: 5 / 3
+            - paragraph [ref=e142]: Avg +0.27%
+        - generic [ref=e143]:
+          - img [ref=e145]
+          - generic [ref=e148]:
+            - paragraph [ref=e149]: Your P&L (Today)
+            - paragraph [ref=e150]: +$1,284.60
+            - paragraph [ref=e151]: +2.18% today
+      - generic [ref=e152]:
+        - generic [ref=e153]:
+          - generic [ref=e154]:
+            - generic [ref=e155]:
+              - generic [ref=e156]:
+                - generic [ref=e157]:
+                  - heading "AAPL" [level=2] [ref=e158]
+                  - generic [ref=e159]:
+                    - img [ref=e160]
+                    - text: +1.25%
+                - paragraph [ref=e163]: Apple Inc.
+              - generic [ref=e164]:
+                - paragraph [ref=e165]: $189.45
+                - paragraph [ref=e166]: +$2.34 today
+            - generic [ref=e167]:
+              - generic [ref=e168]:
+                - button "1W" [ref=e169] [cursor=pointer]
+                - button "1M" [ref=e170] [cursor=pointer]
+                - button "3M" [ref=e171] [cursor=pointer]
+                - button "6M" [ref=e172] [cursor=pointer]
+                - button "1Y" [ref=e173] [cursor=pointer]
+              - generic [ref=e175]:
+                - generic:
+                  - generic:
+                    - paragraph: Jun 11
+                    - paragraph: $183.22
+                - application [ref=e176]:
+                  - generic [ref=e192]:
+                    - generic [ref=e193]:
+                      - generic [ref=e195]: May 28
+                      - generic [ref=e197]: Jun 4
+                      - generic [ref=e199]: Jun 11
+                      - generic [ref=e201]: Jun 18
+                      - generic [ref=e203]: Jun 25
+                    - generic [ref=e204]:
+                      - generic [ref=e206]: $0
+                      - generic [ref=e208]: $50
+                      - generic [ref=e210]: $100
+                      - generic [ref=e212]: $150
+                      - generic [ref=e214]: $200
+            - generic [ref=e215]:
+              - button "Buy AAPL" [ref=e216] [cursor=pointer]:
+                - img [ref=e217]
+                - text: Buy AAPL
+              - button "Sell AAPL" [ref=e220] [cursor=pointer]:
+                - img [ref=e221]
+                - text: Sell AAPL
+              - button "Watchlist" [ref=e224] [cursor=pointer]:
+                - img [ref=e225]
+                - generic [ref=e227]: Watchlist
+          - generic [ref=e228]:
+            - generic [ref=e229]:
+              - heading "Top Movers" [level=3] [ref=e230]
+              - button "View all" [ref=e231] [cursor=pointer]:
+                - text: View all
+                - img [ref=e232]
+            - generic [ref=e234]:
+              - generic [ref=e235] [cursor=pointer]:
+                - generic [ref=e236]:
+                  - generic [ref=e237]:
+                    - generic [ref=e238]:
+                      - generic [ref=e239]: AAPL
+                      - generic [ref=e240]: Tech
+                    - paragraph [ref=e241]: Apple Inc.
+                  - img [ref=e243]
+                - generic [ref=e246]:
+                  - generic [ref=e247]:
+                    - paragraph [ref=e248]: $189.45
+                    - generic [ref=e249]:
+                      - generic [ref=e250]: +$2.34
+                      - generic [ref=e251]: (+1.25%)
+                  - generic [ref=e252]:
+                    - generic [ref=e253]:
+                      - img [ref=e254]
+                      - generic [ref=e256]: 52.3M
+                    - paragraph [ref=e257]: Volume
+              - generic [ref=e258] [cursor=pointer]:
+                - generic [ref=e259]:
+                  - generic [ref=e260]:
+                    - generic [ref=e261]:
+                      - generic [ref=e262]: TSLA
+                      - generic [ref=e263]: EV
+                    - paragraph [ref=e264]: Tesla, Inc.
+                  - img [ref=e266]
+                - generic [ref=e269]:
+                  - generic [ref=e270]:
+                    - paragraph [ref=e271]: $248.70
+                    - generic [ref=e272]:
+                      - generic [ref=e273]: "-$5.20"
+                      - generic [ref=e274]: (-2.05%)
+                  - generic [ref=e275]:
+                    - generic [ref=e276]:
+                      - img [ref=e277]
+                      - generic [ref=e279]: 38.1M
+                    - paragraph [ref=e280]: Volume
+              - generic [ref=e281] [cursor=pointer]:
+                - generic [ref=e282]:
+                  - generic [ref=e283]:
+                    - generic [ref=e284]:
+                      - generic [ref=e285]: NVDA
+                      - generic [ref=e286]: AI/Tech
+                    - paragraph [ref=e287]: NVIDIA Corp.
+                  - img [ref=e289]
+                - generic [ref=e292]:
+                  - generic [ref=e293]:
+                    - paragraph [ref=e294]: $875.35
+                    - generic [ref=e295]:
+                      - generic [ref=e296]: +$18.92
+                      - generic [ref=e297]: (+2.21%)
+                  - generic [ref=e298]:
+                    - generic [ref=e299]:
+                      - img [ref=e300]
+                      - generic [ref=e302]: 41.7M
+                    - paragraph [ref=e303]: Volume
+              - generic [ref=e304] [cursor=pointer]:
+                - generic [ref=e305]:
+                  - generic [ref=e306]:
+                    - generic [ref=e307]:
+                      - generic [ref=e308]: MSFT
+                      - generic [ref=e309]: Tech
+                    - paragraph [ref=e310]: Microsoft Corp.
+                  - img [ref=e312]
+                - generic [ref=e315]:
+                  - generic [ref=e316]:
+                    - paragraph [ref=e317]: $415.20
+                    - generic [ref=e318]:
+                      - generic [ref=e319]: +$3.10
+                      - generic [ref=e320]: (+0.75%)
+                  - generic [ref=e321]:
+                    - generic [ref=e322]:
+                      - img [ref=e323]
+                      - generic [ref=e325]: 22.4M
+                    - paragraph [ref=e326]: Volume
+              - generic [ref=e327] [cursor=pointer]:
+                - generic [ref=e328]:
+                  - generic [ref=e329]:
+                    - generic [ref=e330]:
+                      - generic [ref=e331]: AMZN
+                      - generic [ref=e332]: E-Commerce
+                    - paragraph [ref=e333]: Amazon.com Inc.
+                  - img [ref=e335]
+                - generic [ref=e338]:
+                  - generic [ref=e339]:
+                    - paragraph [ref=e340]: $183.90
+                    - generic [ref=e341]:
+                      - generic [ref=e342]: "-$1.45"
+                      - generic [ref=e343]: (-0.78%)
+                  - generic [ref=e344]:
+                    - generic [ref=e345]:
+                      - img [ref=e346]
+                      - generic [ref=e348]: 31.2M
+                    - paragraph [ref=e349]: Volume
+              - generic [ref=e350] [cursor=pointer]:
+                - generic [ref=e351]:
+                  - generic [ref=e352]:
+                    - generic [ref=e353]:
+                      - generic [ref=e354]: GOOGL
+                      - generic [ref=e355]: Tech
+                    - paragraph [ref=e356]: Alphabet Inc.
+                  - img [ref=e358]
+                - generic [ref=e361]:
+                  - generic [ref=e362]:
+                    - paragraph [ref=e363]: $162.55
+                    - generic [ref=e364]:
+                      - generic [ref=e365]: +$1.85
+                      - generic [ref=e366]: (+1.15%)
+                  - generic [ref=e367]:
+                    - generic [ref=e368]:
+                      - img [ref=e369]
+                      - generic [ref=e371]: 18.9M
+                    - paragraph [ref=e372]: Volume
+              - generic [ref=e373] [cursor=pointer]:
+                - generic [ref=e374]:
+                  - generic [ref=e375]:
+                    - generic [ref=e376]:
+                      - generic [ref=e377]: META
+                      - generic [ref=e378]: Social
+                    - paragraph [ref=e379]: Meta Platforms
+                  - img [ref=e381]
+                - generic [ref=e384]:
+                  - generic [ref=e385]:
+                    - paragraph [ref=e386]: $512.30
+                    - generic [ref=e387]:
+                      - generic [ref=e388]: +$7.65
+                      - generic [ref=e389]: (+1.51%)
+                  - generic [ref=e390]:
+                    - generic [ref=e391]:
+                      - img [ref=e392]
+                      - generic [ref=e394]: 15.6M
+                    - paragraph [ref=e395]: Volume
+              - generic [ref=e396] [cursor=pointer]:
+                - generic [ref=e397]:
+                  - generic [ref=e398]:
+                    - generic [ref=e399]:
+                      - generic [ref=e400]: NFLX
+                      - generic [ref=e401]: Streaming
+                    - paragraph [ref=e402]: Netflix Inc.
+                  - img [ref=e404]
+                - generic [ref=e407]:
+                  - generic [ref=e408]:
+                    - paragraph [ref=e409]: $628.40
+                    - generic [ref=e410]:
+                      - generic [ref=e411]: "-$12.30"
+                      - generic [ref=e412]: (-1.92%)
+                  - generic [ref=e413]:
+                    - generic [ref=e414]:
+                      - img [ref=e415]
+                      - generic [ref=e417]: 9.8M
+                    - paragraph [ref=e418]: Volume
+          - generic [ref=e420]:
+            - generic [ref=e421]:
+              - img [ref=e423]
+              - generic [ref=e426]:
+                - heading "Market News" [level=3] [ref=e427]
+                - paragraph [ref=e428]: Real-time feed
+            - generic [ref=e429]:
+              - generic [ref=e430] [cursor=pointer]:
+                - generic [ref=e432]:
+                  - paragraph [ref=e433]: NVIDIA smashes earnings, AI chip demand "insatiable"
+                  - generic [ref=e434]:
+                    - generic [ref=e435]: NVDA
+                    - generic [ref=e436]: Reuters
+                    - generic [ref=e437]: 2m ago
+                - img [ref=e438]
+              - generic [ref=e442] [cursor=pointer]:
+                - generic [ref=e444]:
+                  - paragraph [ref=e445]: Fed signals rate cut pause as inflation remains stubborn
+                  - generic [ref=e446]:
+                    - generic [ref=e447]: MACRO
+                    - generic [ref=e448]: Bloomberg
+                    - generic [ref=e449]: 15m ago
+                - img [ref=e450]
+              - generic [ref=e454] [cursor=pointer]:
+                - generic [ref=e456]:
+                  - paragraph [ref=e457]: Apple explores generative AI features for iOS 18.5
+                  - generic [ref=e458]:
+                    - generic [ref=e459]: AAPL
+                    - generic [ref=e460]: WSJ
+                    - generic [ref=e461]: 32m ago
+                - img [ref=e462]
+              - generic [ref=e466] [cursor=pointer]:
+                - generic [ref=e468]:
+                  - paragraph [ref=e469]: Tesla recalls 125,000 vehicles over software issue
+                  - generic [ref=e470]:
+                    - generic [ref=e471]: TSLA
+                    - generic [ref=e472]: CNBC
+                    - generic [ref=e473]: 1h ago
+                - img [ref=e474]
+              - generic [ref=e478] [cursor=pointer]:
+                - generic [ref=e480]:
+                  - paragraph [ref=e481]: Meta AI assistant reaches 700M monthly active users
+                  - generic [ref=e482]:
+                    - generic [ref=e483]: META
+                    - generic [ref=e484]: TechCrunch
+                    - generic [ref=e485]: 2h ago
+                - img [ref=e486]
+              - generic [ref=e490] [cursor=pointer]:
+                - generic [ref=e492]:
+                  - paragraph [ref=e493]: Amazon AWS announces new quantum computing services
+                  - generic [ref=e494]:
+                    - generic [ref=e495]: AMZN
+                    - generic [ref=e496]: FT
+                    - generic [ref=e497]: 3h ago
+                - img [ref=e498]
+        - generic [ref=e502]:
+          - generic [ref=e503]:
+            - generic [ref=e504]:
+              - img [ref=e506]
+              - generic [ref=e514]:
+                - heading "AI Analysis" [level=3] [ref=e515]
+                - paragraph [ref=e516]: Powered by market intelligence
+              - generic [ref=e520]: Live
+            - generic [ref=e521]:
+              - generic [ref=e522]:
+                - generic [ref=e523]:
+                  - generic [ref=e524]: NVDA
+                  - generic [ref=e525]:
+                    - img [ref=e526]
+                    - text: Strong Buy
+                - paragraph [ref=e529]: AI chip demand surge with data center orders up 340% YoY. RSI oversold bounce likely.
+                - generic [ref=e530]:
+                  - generic [ref=e531]:
+                    - img [ref=e532]
+                    - text: "Target: $1,050.00"
+                  - generic [ref=e536]:
+                    - img [ref=e537]
+                    - text: 3 months
+                - generic [ref=e541]:
+                  - generic [ref=e542]: AI Confidence
+                  - generic [ref=e543]: 87%
+              - generic [ref=e546]:
+                - generic [ref=e547]:
+                  - generic [ref=e548]: AAPL
+                  - generic [ref=e549]:
+                    - img [ref=e550]
+                    - text: Hold
+                - paragraph [ref=e551]: iPhone sales plateauing in China market. Vision Pro adoption slower than expected.
+                - generic [ref=e552]:
+                  - generic [ref=e553]:
+                    - img [ref=e554]
+                    - text: "Target: $200.00"
+                  - generic [ref=e558]:
+                    - img [ref=e559]
+                    - text: 1 month
+                - generic [ref=e563]:
+                  - generic [ref=e564]: AI Confidence
+                  - generic [ref=e565]: 62%
+              - generic [ref=e568]:
+                - generic [ref=e569]:
+                  - generic [ref=e570]: TSLA
+                  - generic [ref=e571]:
+                    - img [ref=e572]
+                    - text: Sell
+                - paragraph [ref=e575]: Margin compression from price cuts continues. Competition from BYD intensifying.
+                - generic [ref=e576]:
+                  - generic [ref=e577]:
+                    - img [ref=e578]
+                    - text: "Target: $210.00"
+                  - generic [ref=e582]:
+                    - img [ref=e583]
+                    - text: 6 weeks
+                - generic [ref=e587]:
+                  - generic [ref=e588]: AI Confidence
+                  - generic [ref=e589]: 74%
+            - button "Run AI Analysis on AAPL" [ref=e593] [cursor=pointer]:
+              - img [ref=e594]
+              - text: Run AI Analysis on AAPL
+          - generic [ref=e596]:
+            - generic [ref=e597]:
+              - img [ref=e599]
+              - generic [ref=e602]:
+                - heading "My Portfolio" [level=3] [ref=e603]
+                - paragraph [ref=e604]: 4 positions
+            - generic [ref=e605]:
+              - generic [ref=e606]:
+                - paragraph [ref=e607]: Total Value
+                - paragraph [ref=e608]: $21,132.95
+              - generic [ref=e609]:
+                - paragraph [ref=e610]: Total P&L
+                - paragraph [ref=e611]: +$2,644.95
+                - paragraph [ref=e612]: +14.31%
+            - generic [ref=e613]:
+              - application [ref=e615]
+              - generic [ref=e616]:
+                - generic [ref=e617]:
+                  - generic [ref=e620]: AAPL
+                  - generic [ref=e621]: 13.4%
+                - generic [ref=e622]:
+                  - generic [ref=e625]: NVDA
+                  - generic [ref=e626]: 33.1%
+                - generic [ref=e627]:
+                  - generic [ref=e630]: MSFT
+                  - generic [ref=e631]: 39.3%
+                - generic [ref=e632]:
+                  - generic [ref=e635]: TSLA
+                  - generic [ref=e636]: 14.1%
+            - generic [ref=e637]:
+              - generic [ref=e638]:
+                - generic [ref=e639]:
+                  - paragraph [ref=e640]: AAPL
+                  - paragraph [ref=e641]: 15 shares @ $165.20
+                - generic [ref=e642]:
+                  - paragraph [ref=e643]: $2,841.75
+                  - generic [ref=e644]:
+                    - img [ref=e645]
+                    - text: +14.68%
+              - generic [ref=e648]:
+                - generic [ref=e649]:
+                  - paragraph [ref=e650]: NVDA
+                  - paragraph [ref=e651]: 8 shares @ $720.00
+                - generic [ref=e652]:
+                  - paragraph [ref=e653]: $7,002.80
+                  - generic [ref=e654]:
+                    - img [ref=e655]
+                    - text: +21.58%
+              - generic [ref=e658]:
+                - generic [ref=e659]:
+                  - paragraph [ref=e660]: MSFT
+                  - paragraph [ref=e661]: 20 shares @ $380.50
+                - generic [ref=e662]:
+                  - paragraph [ref=e663]: $8,304.00
+                  - generic [ref=e664]:
+                    - img [ref=e665]
+                    - text: +9.12%
+              - generic [ref=e668]:
+                - generic [ref=e669]:
+                  - paragraph [ref=e670]: TSLA
+                  - paragraph [ref=e671]: 12 shares @ $220.00
+                - generic [ref=e672]:
+                  - paragraph [ref=e673]: $2,984.40
+                  - generic [ref=e674]:
+                    - img [ref=e675]
+                    - text: +13.05%
+  - generic [ref=e678]: $0
